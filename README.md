@@ -1,3 +1,4 @@
+![Uploading IMG_20261209_022613.jpg…]()
 # MGC3130 Sensor Based on STM32F103 (隔空手势控制电脑)
 
 Are you still bothered by oily fingers when using your computer? This project uses the MGC3130 chip as a gesture sensor to detect mid-air gestures, with the STM32F103C8T6 as the main controller. The detected gesture signals are sent via a Bluetooth serial port to upper-computer software running on the host PC, enabling control of the computer's up, down, left, and right keys—no touching required, so your screen stays clean and your workflow stays smooth.
