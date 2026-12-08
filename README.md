@@ -22,7 +22,7 @@ Are you still bothered by oily fingers when using your computer? This project us
 | MCLR | PA4 | 主复位芯片 |
 ## 💻 软件说明 (Software Architecture)
 1. **STM32 固件**：使用 C 语言编写（HAL 库），读取 MGC3130 的 I2C 数据，解析手势，通过 UART1 串口发送给蓝牙模块。
-2. **上位机软件**：使用 Python 编写，监听蓝牙串口，收到特定字符后模拟键盘上下左右键。
+2. **上位机软件**：使用 Python 编写。运行test_code.py后，链接设备名为HC-05d的设备监听蓝牙串口，收到特定字符后模拟键盘上下左右键。
 
 ## 🚀 快速上手 (Getting Started)
 1. 克隆仓库到本地：
