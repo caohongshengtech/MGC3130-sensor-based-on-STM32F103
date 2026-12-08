@@ -1,0 +1,10 @@
+../Core/Src/mgc3130.c:9:6:MCLR_set	8	static
+../Core/Src/mgc3130.c:17:6:DisableTouchDetection	40	static
+../Core/Src/mgc3130.c:24:6:DisableApproachDetection	40	static
+../Core/Src/mgc3130.c:31:6:DisableAirWheel	40	static
+../Core/Src/mgc3130.c:37:6:DisableGestures	40	static
+../Core/Src/mgc3130.c:43:6:EnableGestures	40	static
+../Core/Src/mgc3130.c:49:6:EnableDataOutput	40	static
+../Core/Src/mgc3130.c:55:6:LockDataOutput	40	static
+../Core/Src/mgc3130.c:62:6:EIO0_set	32	static
+../Core/Src/mgc3130.c:78:5:EIO0_output	32	static

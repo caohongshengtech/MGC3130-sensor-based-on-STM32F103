@@ -1,0 +1,10 @@
+../Core/Src/mgc3130.c:9:6:MCLR_set	1
+../Core/Src/mgc3130.c:17:6:DisableTouchDetection	1
+../Core/Src/mgc3130.c:24:6:DisableApproachDetection	1
+../Core/Src/mgc3130.c:31:6:DisableAirWheel	1
+../Core/Src/mgc3130.c:37:6:DisableGestures	1
+../Core/Src/mgc3130.c:43:6:EnableGestures	1
+../Core/Src/mgc3130.c:49:6:EnableDataOutput	1
+../Core/Src/mgc3130.c:55:6:LockDataOutput	1
+../Core/Src/mgc3130.c:62:6:EIO0_set	1
+../Core/Src/mgc3130.c:78:5:EIO0_output	2
