@@ -1,4 +1,4 @@
- <img width="4080" height="3060" alt="IMG_20261209_022613" src="https://github.com/user-attachments/assets/a6fcd2f1-ff49-4705-ad2d-126473c3a684" />
+<img width="4080" height="3060" alt="IMG_20261209_022613" src="https://github.com/user-attachments/assets/528b2f15-cb1c-4380-87da-c840249588a4" />
 
 # MGC3130 Sensor Based on STM32F103 (隔空手势控制电脑)
 
